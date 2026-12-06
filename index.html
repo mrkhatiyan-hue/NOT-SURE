@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NG CHEATS Official Store</title>
+    <meta name="description" content="NG CHEATS Official Store featuring subscription plans, support tickets, and Discord support." />
+    <meta property="og:title" content="NG CHEATS Official Store" />
+    <meta property="og:description" content="NG CHEATS Official Store featuring subscription plans, support tickets, and Discord support." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="https://cdn.discordapp.com/icons/1572574078626168932/a271f6fa42c3e4ba911f494a2aa41ed6.png?size=1024" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              display: ['Outfit', 'sans-serif'],
+              mono: ['Space Mono', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #07090f;
+        color: #f1f5f9;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+      .font-mono-tabular {
+        font-family: 'Space Mono', monospace;
+        font-variant-numeric: tabular-nums;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#07090f] text-slate-100 antialiased">
+    <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#07090f]/95 backdrop-blur-md">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-6">
+        <a href="#top" class="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-white whitespace-nowrap shrink-0">
+          <img
+            id="brand-logo"
+            src="https://cdn.discordapp.com/icons/1572574078626168932/a271f6fa42c3e4ba911f494a2aa41ed6.png?size=1024"
+            alt="NG CHEATS logo"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none';document.getElementById('brand-fallback').classList.remove('hidden');"
+            class="h-8 w-8 rounded-lg object-cover border border-slate-700/80"
+          />
+          <span id="brand-fallback" class="hidden flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-xs font-bold text-white">NG</span>
+          <span>NG <span class="text-blue-500">CHEATS</span></span>
+        </a>
+
+        <nav class="flex items-center gap-6 text-sm font-medium text-slate-400">
+          <a href="#products-section" class="whitespace-nowrap shrink-0 transition-colors hover:text-white py-1">Store</a>
+          <a href="#my-tickets-section" class="whitespace-nowrap shrink-0 transition-colors hover:text-white py-1">My Tickets</a>
+          <a
+            href="https://discord.com/invite/EgzPG2r3w"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="hidden sm:inline-block whitespace-nowrap shrink-0 transition-colors hover:text-white py-1"
+          >
+            Discord
+          </a>
+        </nav>
+
+        <div class="shrink-0">
+          <button
+            type="button"
+            onclick="openTicketModal()"
+            class="rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap shrink-0"
+          >
+            Open Ticket
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="mx-auto max-w-6xl px-6 pb-20 pt-14">
+      <section class="border-b border-slate-800/80 pb-14 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">
+          Official Store · Owner SHOURYA
+        </p>
+        <h1 class="mx-auto mt-3 max-w-2xl font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+          NG CHEATS Official Store
+        </h1>
+        <p class="mx-auto mt-4 max-w-xl text-base text-slate-400 leading-relaxed">
+          Select a subscription plan, open a support ticket, and connect with SHOURYA on Discord.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            onclick="openTicketModal()"
+            class="rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap"
+          >
+            Open a Ticket to Buy
+          </button>
+          <a
+            href="https://discord.com/invite/EgzPG2r3w"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-900 px-6 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-slate-600 hover:text-white whitespace-nowrap"
+          >
+            Join Discord Server
+          </a>
+          <button
+            type="button"
+            id="hero-copy-btn"
+            onclick="copyDiscordInvite('hero-copy-btn', 'Copy Invite (EgzPG2r3w)')"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-slate-950 px-4 py-3 text-xs font-medium text-slate-300 transition-colors hover:border-slate-600 hover:text-white whitespace-nowrap"
+          >
+            Copy Invite (EgzPG2r3w)
+          </button>
+        </div>
+      </section>
+
+      <section id="products-section" class="py-14">
+        <div class="mb-8 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="font-display text-2xl font-bold text-white">Subscription Modules</h2>
+          <p class="text-sm text-slate-400">GPAY · PHONEPAY · PAYTM accepted</p>
+        </div>
+        <div id="products-grid" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <section id="my-tickets-section" class="border-t border-slate-800/80 pt-14">
+        <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="font-display text-2xl font-bold text-white">My Support Tickets</h2>
+            <p class="mt-1 text-sm text-slate-400">
+              Saved tickets on this browser. Join Discord or copy invite code <span class="font-mono-tabular text-slate-200">EgzPG2r3w</span> for fast delivery.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="openTicketModal()"
+            class="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-500 whitespace-nowrap"
+          >
+            New Ticket
+          </button>
+        </div>
+        <div id="tickets-container"></div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+      NG CHEATS Official Store · Owner: SHOURYA ·
+      <a
+        href="https://discord.com/invite/EgzPG2r3w"
+        target="_blank"
+        rel="noopener noreferrer"
+        referrerpolicy="no-referrer"
+        class="text-slate-400 underline-offset-4 hover:text-white hover:underline"
+      >
+        Discord Support
+      </a>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+      <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-slate-800 bg-[#0d121f] p-6 sm:p-8 shadow-2xl">
+        <button type="button" onclick="closeProductModal()" class="absolute right-5 top-5 rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white">✕</button>
+        <div class="mb-5 border-b border-slate-800 pb-4 pr-10">
+          <p id="pm-tagline" class="text-xs font-medium uppercase tracking-wider text-blue-400"></p>
+          <h2 id="pm-name" class="mt-1 font-display text-2xl font-bold text-white"></h2>
+          <p id="pm-desc" class="mt-2 text-sm text-slate-300 leading-relaxed"></p>
+        </div>
+        <div class="mb-6">
+          <h3 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-400">Highlights</h3>
+          <div id="pm-highlights" class="grid grid-cols-1 gap-2 rounded-xl border border-slate-800 bg-slate-950/60 p-4 sm:grid-cols-2"></div>
+        </div>
+        <div class="mb-6">
+          <h3 class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-400">Subscription Plans</h3>
+          <div id="pm-prices" class="grid grid-cols-1 gap-2.5 sm:grid-cols-2"></div>
+        </div>
+        <div class="mb-6 rounded-xl border border-blue-500/20 bg-blue-500/5 px-4 py-3 text-center text-sm text-slate-300">
+          Payment accepted via <span class="font-semibold text-white">GPAY · PHONEPAY · PAYTM</span>. Open a ticket to buy with <span class="font-semibold text-white">SHOURYA</span>.
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <button type="button" id="pm-create-ticket" class="flex flex-1 items-center justify-center rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-500 whitespace-nowrap">
+            Create Ticket
+          </button>
+          <a
+            href="https://discord.com/invite/EgzPG2r3w"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="flex flex-1 items-center justify-center rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-slate-500 hover:text-white whitespace-nowrap"
+          >
+            Join Discord Server
+          </a>
+          <button
+            type="button"
+            id="pm-copy-btn"
+            onclick="copyDiscordInvite('pm-copy-btn', 'Copy Invite')"
+            class="inline-flex items-center justify-center rounded-xl border border-slate-800 bg-slate-950 px-4 py-3 text-xs font-medium text-slate-300 hover:border-slate-600 hover:text-white whitespace-nowrap"
+          >
+            Copy Invite
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ticket Modal -->
+    <div id="ticket-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+      <div class="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border border-slate-800 bg-[#0d121f] p-6 sm:p-8 shadow-2xl">
+        <button type="button" onclick="closeTicketModal()" class="absolute right-5 top-5 rounded-lg p-2 text-slate-400 hover:bg-slate-800 hover:text-white">✕</button>
+        <h2 class="font-display text-xl font-bold text-white pr-8">Open Buy or Support Ticket</h2>
+        <p class="mt-1 text-sm text-slate-400">Create a ticket for SHOURYA and join Discord for key delivery.</p>
+        <form id="ticket-form" class="mt-6 space-y-4">
+          <div>
+            <label for="ticket-user" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">Your Discord Username or Name</label>
+            <input id="ticket-user" type="text" required maxlength="60" placeholder="e.g. rohit_op" class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="ticket-product" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">Select Product</label>
+            <select id="ticket-product" class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"></select>
+          </div>
+          <div>
+            <label for="ticket-plan" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">Select Plan</label>
+            <select id="ticket-plan" class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"></select>
+          </div>
+          <div>
+            <label for="ticket-payment" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">Payment Method</label>
+            <select id="ticket-payment" class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none">
+              <option value="GPAY">GPAY</option>
+              <option value="PHONEPAY">PHONEPAY</option>
+              <option value="PAYTM">PAYTM</option>
+              <option value="Support Query">Support Query (No Payment)</option>
+            </select>
+          </div>
+          <div>
+            <label for="ticket-note" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-400">Message (Optional)</label>
+            <textarea id="ticket-note" rows="3" maxlength="800" placeholder="Write your question or payment note..." class="w-full rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-blue-500 focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="w-full rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-500">
+            Create Ticket
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Background Music Player (Not Sure - Cheema Y | Gur Sidhu) -->
+    <div aria-hidden="true" class="pointer-events-none fixed bottom-0 right-0 h-px w-px overflow-hidden opacity-0">
+      <div id="yt-music-player"></div>
+    </div>
+    <aside aria-label="Background Music Player" class="fixed bottom-4 right-4 z-40 flex items-center gap-3 rounded-xl border border-slate-800 bg-[#0d121f]/95 px-3.5 py-2.5 shadow-xl backdrop-blur-md">
+      <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400 text-sm">♪</div>
+      <div class="min-w-0 pr-1">
+        <p class="truncate text-xs font-semibold text-white">Not Sure</p>
+        <p id="music-subtitle" class="truncate text-[11px] text-slate-400">Cheema Y · Gur Sidhu</p>
+      </div>
+      <div class="flex items-center gap-1.5">
+        <button type="button" id="music-play-btn" onclick="toggleMusicPlay()" class="flex h-8 px-2.5 items-center justify-center rounded-lg bg-blue-600 text-xs font-semibold text-white hover:bg-blue-500">Play</button>
+        <button type="button" id="music-mute-btn" onclick="toggleMusicMute()" class="flex h-8 px-2.5 items-center justify-center rounded-lg border border-slate-800 bg-slate-900 text-xs text-slate-300 hover:text-white">Mute</button>
+      </div>
+    </aside>
+
+    <script>
+      const DISCORD_SHORT_URL = 'https://discord.gg/EgzPG2r3w';
+      const STORAGE_KEY = 'ng_cheats_static_tickets';
+
+      const PRODUCTS = [
+        {
+          id: 'aimbot',
+          name: 'AIMBOT',
+          tagline: 'Precision targeting',
+          description: 'High-precision Aimbot subscription with flexible key durations.',
+          startingPrice: '₹79',
+          lifetimePrice: '₹599',
+          prices: [
+            { duration: '1 Day Key', price: '₹79' },
+            { duration: '7 Days Key', price: '₹199' },
+            { duration: '30 Days Key', price: '₹399' },
+            { duration: 'Lifetime', price: '₹599' }
+          ],
+          highlights: ['Available Subscription Plans', '1 Day to Lifetime Keys', 'GPAY · PHONEPAY · PAYTM', 'Instant Ticket Support']
+        },
+        {
+          id: 'silent-aim-exe',
+          name: 'SILENT AIM EXE',
+          tagline: 'Silent Aim EXE',
+          description: 'Smooth and reliable Silent Aim EXE plans from 1 Day up to Lifetime.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹99' },
+            { duration: '15 Days', price: '₹149' },
+            { duration: '30 Days', price: '₹249' },
+            { duration: '60 Days', price: '₹399' },
+            { duration: '90 Days', price: '₹499' },
+            { duration: 'Lifetime', price: '₹699' }
+          ],
+          highlights: ['Multiple Plan Durations (1D - Lifetime)', 'GPAY · PHONEPAY · PAYTM', 'Open a Ticket to Buy', 'Fast Key Delivery']
+        },
+        {
+          id: 'basic-panel',
+          name: 'BASIC PANEL',
+          tagline: 'Fast service',
+          description: 'Fast service Basic Panel with affordable daily, monthly, and lifetime plans.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹99' },
+            { duration: '15 Days', price: '₹149' },
+            { duration: '30 Days', price: '₹249' },
+            { duration: '60 Days', price: '₹399' },
+            { duration: '90 Days', price: '₹499' },
+            { duration: 'Lifetime', price: '₹699' }
+          ],
+          highlights: ['Fast Service', 'Flexible 1D to 90D & Lifetime Plans', 'GPAY · PHONEPAY · PAYTM', 'Open a Ticket to Buy']
+        },
+        {
+          id: 'uid-bypass',
+          name: 'UID BYPASS',
+          tagline: 'UID protection',
+          description: 'Dedicated UID Bypass plans for seamless access and protection.',
+          startingPrice: '₹75',
+          lifetimePrice: '₹2,300',
+          prices: [
+            { duration: '1 Day', price: '₹75' },
+            { duration: '10 Days', price: '₹750' },
+            { duration: '1 Month', price: '₹900' },
+            { duration: 'Lifetime', price: '₹2300' }
+          ],
+          highlights: ['1 Day, 10 Days, 1 Month & Lifetime', 'GPAY · PHONEPAY · PAYTM', 'Open a Ticket to Buy', 'Reliable UID Bypass']
+        },
+        {
+          id: 'fps-booster',
+          name: 'NG CHEATS • FPS BOOSTER',
+          tagline: 'Zero lag',
+          description: 'Zero lag, more FPS, and safe performance optimization tool.',
+          startingPrice: '₹49',
+          lifetimePrice: '₹699',
+          prices: [
+            { duration: '1 Day', price: '₹49' },
+            { duration: '7 Days', price: '₹149' },
+            { duration: '15 Days', price: '₹249' },
+            { duration: '30 Days', price: '₹399' },
+            { duration: 'Lifetime', price: '₹699' }
+          ],
+          highlights: ['Zero Lag', 'More FPS', 'Safe Performance Optimization', 'GPAY · PHONEPAY · PAYTM']
+        },
+        {
+          id: 'aim-kill-pvt',
+          name: 'NG CHEATS • AIM KILL PVT',
+          tagline: 'Private build',
+          description: 'Private build Aim Kill suite built for 70 to 80 matches safe.',
+          startingPrice: '₹99',
+          lifetimePrice: '₹1,299',
+          prices: [
+            { duration: '1 Day', price: '₹99' },
+            { duration: '3 Days', price: '₹199' },
+            { duration: '7 Days', price: '₹349' },
+            { duration: '15 Days', price: '₹549' },
+            { duration: '30 Days', price: '₹799' },
+            { duration: 'Lifetime', price: '₹1,299' }
+          ],
+          highlights: ['Private Build', '70 to 80 Matches Safe', 'GPAY · PHONEPAY · PAYTM', 'Open a Ticket to Buy']
+        }
+      ];
+
+      function copyDiscordInvite(buttonId, defaultLabel) {
+        navigator.clipboard.writeText(DISCORD_SHORT_URL);
+        const btn = document.getElementById(buttonId);
+        if (btn) {
+          btn.textContent = 'Invite Copied!';
+          setTimeout(() => { btn.textContent = defaultLabel; }, 1800);
+        }
+      }
+
+      function renderProducts() {
+        const grid = document.getElementById('products-grid');
+        grid.innerHTML = '';
+        PRODUCTS.forEach((product) => {
+          const card = document.createElement('article');
+          card.className = 'flex flex-col rounded-2xl border border-slate-800/90 bg-[#0d121f] p-6 transition-transform duration-200 hover:-translate-y-0.5 hover:border-blue-500/50';
+
+          const tagline = document.createElement('p');
+          tagline.className = 'text-xs font-medium uppercase tracking-wider text-slate-400';
+          tagline.textContent = product.tagline;
+
+          const title = document.createElement('h3');
+          title.className = 'mt-1 font-display text-lg font-bold text-white';
+          title.textContent = product.name;
+
+          const desc = document.createElement('p');
+          desc.className = 'mt-2 flex-1 text-sm text-slate-400 leading-relaxed';
+          desc.textContent = product.description;
+
+          const footer = document.createElement('div');
+          footer.className = 'mt-5 border-t border-slate-800/80 pt-4';
+
+          const priceRow = document.createElement('div');
+          priceRow.className = 'mb-4 flex items-center justify-between text-xs text-slate-400';
+          const startSpan = document.createElement('span');
+          startSpan.textContent = 'Starts at ';
+          const startStrong = document.createElement('strong');
+          startStrong.className = 'font-mono-tabular text-sm text-white';
+          startStrong.textContent = product.startingPrice;
+          startSpan.appendChild(startStrong);
+
+          const lifeSpan = document.createElement('span');
+          lifeSpan.textContent = 'Lifetime ';
+          const lifeStrong = document.createElement('strong');
+          lifeStrong.className = 'font-mono-tabular text-sm text-blue-400';
+          lifeStrong.textContent = product.lifetimePrice;
+          lifeSpan.appendChild(lifeStrong);
+
+          priceRow.append(startSpan, lifeSpan);
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'w-full rounded-xl border border-blue-500/30 bg-blue-500/10 px-4 py-2.5 text-sm font-semibold text-blue-300 transition-colors hover:bg-blue-600 hover:text-white';
+          btn.textContent = 'View Plans & Buy';
+          btn.onclick = () => openProductModal(product);
+
+          footer.append(priceRow, btn);
+          card.append(tagline, title, desc, footer);
+          grid.appendChild(card);
+        });
+      }
+
+      function openProductModal(product) {
+        document.getElementById('pm-tagline').textContent = product.tagline;
+        document.getElementById('pm-name').textContent = product.name;
+        document.getElementById('pm-desc').textContent = product.description;
+
+        const hl = document.getElementById('pm-highlights');
+        hl.innerHTML = '';
+        product.highlights.forEach((item) => {
+          const div = document.createElement('div');
+          div.className = 'text-sm text-slate-200';
+          div.textContent = '✓ ' + item;
+          hl.appendChild(div);
+        });
+
+        const pr = document.getElementById('pm-prices');
+        pr.innerHTML = '';
+        product.prices.forEach((tier) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between rounded-lg border border-slate-800 bg-slate-950/70 px-3.5 py-2.5 text-sm';
+          const d = document.createElement('span');
+          d.className = 'text-slate-300';
+          d.textContent = tier.duration;
+          const p = document.createElement('span');
+          p.className = 'font-mono-tabular font-semibold text-blue-400';
+          p.textContent = tier.price;
+          row.append(d, p);
+          pr.appendChild(row);
+        });
+
+        document.getElementById('pm-create-ticket').onclick = () => {
+          closeProductModal();
+          openTicketModal(product.name);
+        };
+
+        const modal = document.getElementById('product-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeProductModal() {
+        const modal = document.getElementById('product-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      function populateTicketOptions(preselect) {
+        const productSelect = document.getElementById('ticket-product');
+        productSelect.innerHTML = '';
+        PRODUCTS.forEach((p) => {
+          const opt = document.createElement('option');
+          opt.value = p.name;
+          opt.textContent = p.name;
+          productSelect.appendChild(opt);
+        });
+        const sup = document.createElement('option');
+        sup.value = 'General Support';
+        sup.textContent = 'General Support';
+        productSelect.appendChild(sup);
+        if (preselect) productSelect.value = preselect;
+        updatePlanOptions();
+      }
+
+      function updatePlanOptions() {
+        const productName = document.getElementById('ticket-product').value;
+        const planSelect = document.getElementById('ticket-plan');
+        planSelect.innerHTML = '';
+        const found = PRODUCTS.find((p) => p.name === productName);
+        const options = found ? found.prices.map((t) => `${t.duration} (${t.price})`) : ['General Support (Free)'];
+        options.forEach((label) => {
+          const opt = document.createElement('option');
+          opt.value = label;
+          opt.textContent = label;
+          planSelect.appendChild(opt);
+        });
+      }
+
+      function openTicketModal(preselect) {
+        populateTicketOptions(preselect);
+        const modal = document.getElementById('ticket-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeTicketModal() {
+        const modal = document.getElementById('ticket-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      function getTickets() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        } catch {
+          return [];
+        }
+      }
+
+      function saveTickets(list) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      }
+
+      function renderTickets() {
+        const container = document.getElementById('tickets-container');
+        const tickets = getTickets();
+        container.innerHTML = '';
+        if (tickets.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'rounded-2xl border border-dashed border-slate-800 bg-[#0d121f]/60 p-10 text-center text-sm text-slate-400';
+          empty.textContent = 'You have no open tickets yet. Select a product above or click "New Ticket".';
+          container.appendChild(empty);
+          return;
+        }
+
+        const grid = document.createElement('div');
+        grid.className = 'grid grid-cols-1 gap-4 md:grid-cols-2';
+        tickets.forEach((t) => {
+          const card = document.createElement('div');
+          card.className = 'flex flex-col justify-between rounded-2xl border border-slate-800 bg-[#0d121f] p-5';
+
+          const top = document.createElement('div');
+          const idLine = document.createElement('div');
+          idLine.className = 'flex items-center justify-between text-xs text-slate-400';
+          const idSpan = document.createElement('span');
+          idSpan.className = 'font-mono-tabular font-semibold text-blue-400';
+          idSpan.textContent = t.id;
+          const stSpan = document.createElement('span');
+          stSpan.textContent = t.status;
+          idLine.append(idSpan, stSpan);
+
+          const title = document.createElement('h3');
+          title.className = 'mt-1 font-display text-base font-bold text-white';
+          title.textContent = `${t.product} — ${t.plan}`;
+
+          const meta = document.createElement('p');
+          meta.className = 'mt-1 text-xs text-slate-400';
+          meta.textContent = `User: ${t.user} · Payment: ${t.payment}`;
+
+          top.append(idLine, title, meta);
+          if (t.note) {
+            const noteEl = document.createElement('p');
+            noteEl.className = 'mt-3 border-t border-slate-800/80 pt-3 text-xs text-slate-300';
+            noteEl.textContent = t.note;
+            top.appendChild(noteEl);
+          }
+
+          const actions = document.createElement('div');
+          actions.className = 'mt-4 flex items-center gap-2';
+
+          const dc = document.createElement('a');
+          dc.href = 'https://discord.com/invite/EgzPG2r3w';
+          dc.target = '_blank';
+          dc.rel = 'noopener noreferrer';
+          dc.referrerPolicy = 'no-referrer';
+          dc.className = 'flex flex-1 items-center justify-center rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-500 whitespace-nowrap';
+          dc.textContent = 'Continue on Discord';
+
+          const del = document.createElement('button');
+          del.type = 'button';
+          del.className = 'rounded-xl border border-red-500/30 bg-red-500/10 px-3 py-2 text-xs text-red-300 hover:bg-red-500/20';
+          del.textContent = 'Delete';
+          del.onclick = () => {
+            saveTickets(getTickets().filter((x) => x.id !== t.id));
+            renderTickets();
+          };
+
+          actions.append(dc, del);
+          card.append(top, actions);
+          grid.appendChild(card);
+        });
+        container.appendChild(grid);
+      }
+
+      document.getElementById('ticket-product').addEventListener('change', updatePlanOptions);
+      document.getElementById('ticket-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const user = document.getElementById('ticket-user').value.trim();
+        if (!user) return;
+        const ticket = {
+          id: 'NG-' + Math.floor(1000 + Math.random() * 9000),
+          user,
+          product: document.getElementById('ticket-product').value,
+          plan: document.getElementById('ticket-plan').value,
+          payment: document.getElementById('ticket-payment').value,
+          note: document.getElementById('ticket-note').value.trim(),
+          status: 'OPEN',
+        };
+        const list = getTickets();
+        list.unshift(ticket);
+        saveTickets(list);
+        document.getElementById('ticket-user').value = '';
+        document.getElementById('ticket-note').value = '';
+        closeTicketModal();
+        renderTickets();
+        document.getElementById('my-tickets-section').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('product-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'product-modal') closeProductModal();
+      });
+      document.getElementById('ticket-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'ticket-modal') closeTicketModal();
+      });
+
+      // Background Music (Not Sure - Cheema Y | Gur Sidhu)
+      let ytPlayer = null;
+      let ytPlaying = false;
+      let ytMuted = false;
+      let ytUserPaused = false;
+      let ytFallbackUsed = false;
+
+      window.onYouTubeIframeAPIReady = function () {
+        ytPlayer = new YT.Player('yt-music-player', {
+          videoId: 'P_5lOTAnpLw',
+          playerVars: {
+            autoplay: 1,
+            controls: 0,
+            disablekb: 1,
+            fs: 0,
+            loop: 1,
+            playlist: 'P_5lOTAnpLw',
+            modestbranding: 1,
+            playsinline: 1,
+            rel: 0
+          },
+          events: {
+            onReady: function (e) {
+              e.target.setVolume(65);
+              e.target.unMute();
+              e.target.playVideo();
+              setTimeout(() => {
+                if (!ytUserPaused && (!ytPlaying || e.target.isMuted())) {
+                  document.getElementById('music-subtitle').textContent = 'Tap anywhere to play';
+                }
+              }, 1000);
+            },
+            onStateChange: function (e) {
+              if (e.data === YT.PlayerState.PLAYING) {
+                ytPlaying = true;
+                ytMuted = e.target.isMuted();
+                document.getElementById('music-play-btn').textContent = 'Pause';
+                document.getElementById('music-mute-btn').textContent = ytMuted ? 'Unmute' : 'Mute';
+                if (!ytMuted) {
+                  document.getElementById('music-subtitle').textContent = 'Cheema Y · Gur Sidhu';
+                }
+              } else if (e.data === YT.PlayerState.PAUSED) {
+                ytPlaying = false;
+                document.getElementById('music-play-btn').textContent = 'Play';
+              } else if (e.data === YT.PlayerState.ENDED && !ytUserPaused) {
+                e.target.playVideo();
+              }
+            },
+            onError: function (e) {
+              if (!ytFallbackUsed) {
+                ytFallbackUsed = true;
+                e.target.loadVideoById({ videoId: '7A9VHHzWV1g', startSeconds: 0 });
+                e.target.unMute();
+                e.target.playVideo();
+              }
+            }
+          }
+        });
+      };
+
+      function unlockMusicOnGesture() {
+        if (!ytPlayer || ytUserPaused) return;
+        ytPlayer.unMute();
+        ytPlayer.setVolume(65);
+        ytPlayer.playVideo();
+        ytMuted = false;
+        document.getElementById('music-mute-btn').textContent = 'Mute';
+        document.getElementById('music-subtitle').textContent = 'Cheema Y · Gur Sidhu';
+        if (ytPlaying) {
+          window.removeEventListener('pointerdown', unlockMusicOnGesture, true);
+          window.removeEventListener('keydown', unlockMusicOnGesture, true);
+        }
+      }
+      window.addEventListener('pointerdown', unlockMusicOnGesture, { capture: true, passive: true });
+      window.addEventListener('keydown', unlockMusicOnGesture, { capture: true, passive: true });
+
+      function toggleMusicPlay() {
+        if (!ytPlayer) return;
+        if (ytPlaying) {
+          ytUserPaused = true;
+          ytPlayer.pauseVideo();
+        } else {
+          ytUserPaused = false;
+          ytPlayer.unMute();
+          ytPlayer.setVolume(65);
+          ytPlayer.playVideo();
+        }
+      }
+
+      function toggleMusicMute() {
+        if (!ytPlayer) return;
+        if (ytMuted) {
+          ytPlayer.unMute();
+          ytPlayer.setVolume(65);
+          ytMuted = false;
+          document.getElementById('music-mute-btn').textContent = 'Mute';
+        } else {
+          ytPlayer.mute();
+          ytMuted = true;
+          document.getElementById('music-mute-btn').textContent = 'Unmute';
+        }
+      }
+
+      const ytScript = document.createElement('script');
+      ytScript.src = 'https://www.youtube.com/iframe_api';
+      ytScript.async = true;
+      document.head.appendChild(ytScript);
+
+      renderProducts();
+      renderTickets();
+    </script>
+  </body>
+</html>
